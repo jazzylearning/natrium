@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natrium, Kalium & Kreatinin — Cardiovascular Medicine Guide</title>
+<style>
+  :root {
+    --primary: #1a3a5c;
+    --secondary: #2980b9;
+    --accent: #e74c3c;
+    --sodium: #f39c12;
+    --potassium: #8e44ad;
+    --creatinine: #27ae60;
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #2c3e50;
+    --light-text: #7f8c8d;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    background: linear-gradient(135deg, #1a3a5c 0%, #2980b9 50%, #1a3a5c 100%);
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px 50px;
+  }
+  .hero h1 { font-size: 2.6rem; margin-bottom: 10px; letter-spacing: 1px; }
+  .hero .subtitle { font-size: 1.15rem; opacity: .85; max-width: 750px; margin: 0 auto; }
+
+  /* ── Navigation ── */
+  .toc {
+    max-width: 1100px; margin: -30px auto 30px; padding: 25px 30px;
+    background: var(--card); border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  }
+  .toc h2 { font-size: 1.3rem; margin-bottom: 12px; color: var(--primary); }
+  .toc ul { list-style: none; columns: 2; gap: 20px; }
+  .toc li { padding: 4px 0; }
+  .toc a { color: var(--secondary); text-decoration: none; font-weight: 500; }
+  .toc a:hover { text-decoration: underline; }
+
+  /* ── Sections ── */
+  .container { max-width: 1100px; margin: 0 auto 40px; padding: 0 20px; }
+  section { margin-bottom: 50px; }
+  section > h2 {
+    font-size: 1.8rem; padding: 12px 20px; border-radius: 8px;
+    color: #fff; margin-bottom: 20px;
+  }
+  .sodium-section > h2 { background: var(--sodium); }
+  .potassium-section > h2 { background: var(--potassium); }
+  .creatinine-section > h2 { background: var(--creatinine); }
+  .interaction-section > h2 { background: var(--secondary); }
+  .cv-section > h2 { background: var(--accent); }
+
+  h3 { font-size: 1.25rem; color: var(--primary); margin: 22px 0 10px; border-left: 4px solid var(--secondary); padding-left: 12px; }
+
+  .card {
+    background: var(--card); border-radius: 10px; padding: 24px 28px;
+    margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.05);
+  }
+
+  /* ── Info boxes ── */
+  .info-box {
+    border-left: 5px solid var(--secondary); background: #eaf2f8;
+    padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0;
+  }
+  .info-box.warn { border-color: var(--accent); background: #fdedec; }
+  .info-box.tip { border-color: var(--creatinine); background: #e8f8f5; }
+
+  /* ── Tables ── */
+  table {
+    width: 100%; border-collapse: collapse; margin: 16px 0;
+    background: var(--card); border-radius: 8px; overflow: hidden;
+    box-shadow: 0 1px 6px rgba(0,0,0,.06);
+  }
+  th { background: var(--primary); color: #fff; padding: 12px 14px; text-align: left; font-weight: 600; }
+  td { padding: 11px 14px; border-bottom: 1px solid #ecf0f1; }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) { background: #f9fbfc; }
+
+  /* ── Diagram boxes ── */
+  .diagram {
+    background: #fefefe; border: 2px dashed #bdc3c7; border-radius: 10px;
+    padding: 24px; text-align: center; margin: 20px 0; font-family: 'Courier New', monospace;
+    font-size: .92rem; line-height: 1.9; color: var(--primary);
+  }
+
+  /* ── Organ grid ── */
+  .organ-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px; margin: 16px 0;
+  }
+  .organ-card {
+    background: var(--card); border-radius: 10px; padding: 20px;
+    border-top: 4px solid var(--secondary);
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  }
+  .organ-card h4 { color: var(--secondary); margin-bottom: 8px; font-size: 1.1rem; }
+
+  /* ── Lists ── */
+  ul, ol { margin-left: 22px; margin-bottom: 12px; }
+  li { margin-bottom: 5px; }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center; padding: 30px; color: var(--light-text);
+    font-size: .85rem; border-top: 1px solid #dfe6e9;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 700px) {
+    .hero h1 { font-size: 1.8rem; }
+    .toc ul { columns: 1; }
+    .organ-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- HERO -->
+<!-- ════════════════════════════════════════════════════════ -->
+<div class="hero">
+  <h1>🫀 Natrium · Kalium · Kreatinin</h1>
+  <p class="subtitle">A comprehensive guide to how sodium, potassium and creatinine are produced, regulated, and eliminated — and why they matter for every organ, especially the cardiovascular system.</p>
+</div>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- TABLE OF CONTENTS -->
+<!-- ════════════════════════════════════════════════════════ -->
+<div class="toc">
+  <h2>📑 Table of Contents</h2>
+  <ul>
+    <li><a href="#sodium-overview">1. Natrium (Sodium) — Overview</a></li>
+    <li><a href="#sodium-creation">1a. Creation &amp; Sources</a></li>
+    <li><a href="#sodium-elimination">1b. Elimination Pathways</a></li>
+    <li><a href="#sodium-water">1c. Water-Binding Effect of Salt</a></li>
+    <li><a href="#sodium-organs">1d. Impact on Every Organ System</a></li>
+    <li><a href="#potassium-overview">2. Kalium (Potassium) — Overview</a></li>
+    <li><a href="#potassium-creation">2a. Creation &amp; Sources</a></li>
+    <li><a href="#potassium-elimination">2b. Elimination Pathways</a></li>
+    <li><a href="#potassium-organs">2c. Impact on Every Organ System</a></li>
+    <li><a href="#creatinine-overview">3. Kreatinin (Creatinine) — Overview</a></li>
+    <li><a href="#creatinine-creation">3a. Creation &amp; Metabolism</a></li>
+    <li><a href="#creatinine-elimination">3b. Elimination &amp; GFR</a></li>
+    <li><a href="#creatinine-organs">3c. Impact on Organ Systems</a></li>
+    <li><a href="#interactions">4. Interactions Between Na⁺, K⁺ &amp; Creatinine</a></li>
+    <li><a href="#raas">5. The RAAS System — Master Regulator</a></li>
+    <li><a href="#cv-effects">6. Cardiovascular Effects In Depth</a></li>
+    <li><a href="#clinical">7. Clinical Reference Ranges &amp; Red Flags</a></li>
+    <li><a href="#medications">8. Key Cardiovascular Medications &amp; Electrolytes</a></li>
+    <li><a href="#practical">9. Practical Take-Aways</a></li>
+  </ul>
+</div>
+
+<div class="container">
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 1. SODIUM -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="sodium-section" id="sodium-overview">
+  <h2>1. Natrium (Sodium — Na⁺)</h2>
+
+  <div class="card">
+    <p><strong>Sodium</strong> is the principal <em>extracellular</em> cation (positively charged ion). Normal serum concentration: <strong>135–145 mmol/L</strong>. The body of an average adult contains about <strong>100 g (≈ 4,350 mmol)</strong> of sodium, roughly 40 % of which is locked in bone and not easily exchangeable.</p>
+    <p>Sodium is <strong>not synthesized</strong> by the body — it must be taken in through diet. However, its <em>regulation</em> (retention vs. excretion) is an elaborate hormonal process critically linked to blood pressure and cardiovascular health.</p>
+  </div>
+
+  <!-- 1a Creation -->
+  <h3 id="sodium-creation">1a. Creation &amp; Dietary Sources</h3>
+  <div class="card">
+    <p>Unlike hormones or metabolites, Na⁺ is an <strong>element</strong> — it cannot be "created" or "destroyed" by metabolism. It enters the body exclusively through:</p>
+    <ul>
+      <li><strong>Table salt (NaCl)</strong> — the dominant source. 1 g NaCl ≈ 0.4 g Na⁺ (≈ 17 mmol).</li>
+      <li><strong>Processed foods</strong> — bread, cured meats, cheese, canned goods, sauces.</li>
+      <li><strong>Natural foods</strong> — small amounts in vegetables, milk, meat.</li>
+      <li><strong>Medications &amp; IV fluids</strong> — e.g., 0.9 % NaCl ("normal saline") contains 154 mmol/L Na⁺.</li>
+    </ul>
+    <div class="info-box">
+      <strong>Recommended intake:</strong> WHO recommends &lt; 2 g Na⁺/day (≈ 5 g salt). The average Western diet delivers <strong>3.5–5 g Na⁺/day</strong> — nearly double the recommendation.
+    </div>
+  </div>
+
+  <!-- 1b Elimination -->
+  <h3 id="sodium-elimination">1b. Elimination Pathways</h3>
+  <div class="card">
+    <table>
+      <tr><th>Route</th><th>% of Daily Excretion</th><th>Notes</th></tr>
+      <tr><td><strong>Kidneys (urine)</strong></td><td>~90–95 %</td><td>Main regulated pathway. Aldosterone ↑ → Na⁺ reabsorption ↑. ANP/BNP ↑ → Na⁺ excretion ↑.</td></tr>
+      <tr><td><strong>Sweat</strong></td><td>~2–5 %</td><td>Can rise dramatically with exercise/heat (up to 40–60 mmol/L in sweat).</td></tr>
+      <tr><td><strong>GI tract (feces)</strong></td><td>~1–2 %</td><td>Rises sharply with diarrhoea or vomiting.</td></tr>
+    </table>
+
+    <h4 style="margin-top:18px;">Kidney Handling — Step by Step</h4>
+    <div class="diagram">
+      Glomerulus → filters ~25,000 mmol Na⁺/day<br>
+      ↓<br>
+      <strong>Proximal tubule</strong> → reabsorbs ~65 % (via Na⁺/H⁺ exchanger, Na⁺-glucose co-transport)<br>
+      ↓<br>
+      <strong>Loop of Henle (thick ascending limb)</strong> → reabsorbs ~25 % (Na⁺-K⁺-2Cl⁻ co-transporter — <em>target of loop diuretics</em>)<br>
+      ↓<br>
+      <strong>Distal convoluted tubule</strong> → reabsorbs ~5 % (Na⁺-Cl⁻ co-transporter — <em>target of thiazide diuretics</em>)<br>
+      ↓<br>
+      <strong>Collecting duct</strong> → reabsorbs ~3 % (ENaC channels — <em>regulated by aldosterone; target of spironolactone / amiloride</em>)<br>
+      ↓<br>
+      Final urine: only <strong>~100–200 mmol Na⁺/day</strong> excreted (≈ 0.5–1 % of filtered load)
+    </div>
+
+    <div class="info-box tip">
+      <strong>Key hormones controlling Na⁺ excretion:</strong>
+      <ul>
+        <li><strong>Aldosterone</strong> (from adrenal cortex) — promotes Na⁺ retention + K⁺ excretion.</li>
+        <li><strong>ANP / BNP</strong> (from heart) — promote Na⁺ excretion (natriuresis).</li>
+        <li><strong>ADH / Vasopressin</strong> — retains <em>water</em> (not Na⁺ directly), diluting serum Na⁺.</li>
+        <li><strong>Angiotensin II</strong> — stimulates aldosterone + direct Na⁺ reabsorption in proximal tubule.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 1c Water Binding -->
+  <h3 id="sodium-water">1c. The Water-Binding Effect of Salt — Explained in Detail</h3>
+  <div class="card">
+    <p>This is one of the <strong>most cardiovascularly important</strong> concepts to understand:</p>
+
+    <h4>The Osmotic Principle</h4>
+    <p>Sodium is the <em>dominant osmole</em> in extracellular fluid. The body maintains a strict <strong>osmolality</strong> (~285–295 mOsm/kg). When you ingest excess salt:</p>
+    <ol>
+      <li><strong>Serum osmolality rises</strong> → detected by osmoreceptors in the hypothalamus.</li>
+      <li><strong>ADH (vasopressin) is released</strong> from the posterior pituitary.</li>
+      <li><strong>ADH inserts aquaporin-2 channels</strong> in the kidney collecting ducts → water is reabsorbed back into the blood.</li>
+      <li><strong>Thirst is stimulated</strong> → you drink more water.</li>
+      <li><strong>Result:</strong> Extracellular fluid volume <strong>expands</strong> to dilute the extra Na⁺ back to normal osmolality.</li>
+    </ol>
+
+    <div class="info-box warn">
+      <strong>The critical chain:</strong><br>
+      <em>More salt → more water retained → more blood volume → higher venous return → higher cardiac output → <strong>higher blood pressure</strong></em>
+    </div>
+
+    <h4>Quantifying the Effect</h4>
+    <p>For every <strong>1 g of extra NaCl</strong> retained, the body retains approximately <strong>200 mL of water</strong> to maintain osmolality. A person consuming 12 g salt/day instead of 5 g retains an extra ~1.4 L of fluid. This directly increases:</p>
+    <ul>
+      <li><strong>Blood volume</strong> (preload on the heart).</li>
+      <li><strong>Interstitial fluid</strong> — can cause <strong>edema</strong> (ankle swelling, pulmonary congestion).</li>
+      <li><strong>Blood pressure</strong> — by 5–10 mmHg in salt-sensitive individuals.</li>
+    </ul>
+
+    <h4>Beyond Osmosis — Vascular Damage</h4>
+    <p>Modern research shows sodium also harms vessels <em>independently</em> of blood pressure:</p>
+    <ul>
+      <li><strong>Endothelial glycocalyx damage</strong> — high Na⁺ stiffens the endothelial surface layer, reducing nitric oxide (NO) production → vasoconstriction.</li>
+      <li><strong>Immune cell activation</strong> — Na⁺ accumulates in skin/muscle interstitium, activating macrophages and T-cells → pro-inflammatory state.</li>
+      <li><strong>Arterial stiffness</strong> — Na⁺ promotes collagen cross-linking in vessel walls.</li>
+      <li><strong>Left ventricular hypertrophy (LVH)</strong> — even at "normal" blood pressures, high salt intake is associated with increased cardiac muscle mass.</li>
+    </ul>
+  </div>
+
+  <!-- 1d Organ Impact -->
+  <h3 id="sodium-organs">1d. Impact of Sodium on Every Organ System</h3>
+  <div class="organ-grid">
+    <div class="organ-card">
+      <h4>🫀 Heart &amp; Blood Vessels</h4>
+      <ul>
+        <li>↑ blood volume → ↑ preload → ↑ cardiac workload</li>
+        <li>Promotes <strong>hypertension</strong> (the #1 modifiable CV risk factor)</li>
+        <li>Drives <strong>left ventricular hypertrophy</strong> and fibrosis</li>
+        <li>Worsens <strong>heart failure</strong> (fluid overload → pulmonary edema)</li>
+        <li>Promotes <strong>arterial stiffness</strong> and atherosclerosis</li>
+        <li>↑ risk of <strong>stroke</strong> and <strong>myocardial infarction</strong></li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🧠 Brain &amp; Nervous System</h4>
+      <ul>
+        <li><strong>Hyponatremia</strong> (&lt;130): confusion, seizures, brain edema → potentially fatal</li>
+        <li><strong>Hypernatremia</strong> (&gt;150): brain cell shrinkage → delirium, coma</li>
+        <li>Na⁺ is essential for <strong>action potential generation</strong> (voltage-gated Na⁺ channels)</li>
+        <li>Rapid correction of hyponatremia → <strong>osmotic demyelination syndrome</strong> (central pontine myelinolysis)</li>
+        <li>Chronic high salt → associated with ↑ risk of <strong>dementia</strong></li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🫁 Lungs</h4>
+      <ul>
+        <li>Fluid overload from Na⁺ retention → <strong>pulmonary edema</strong></li>
+        <li>Pulmonary hypertension can develop with chronic fluid overload</li>
+        <li>Na⁺ concentration in airway surface liquid affects mucociliary clearance</li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🫘 Kidneys</h4>
+      <ul>
+        <li>High Na⁺ intake → ↑ glomerular pressure → <strong>hyperfiltration injury</strong></li>
+        <li>Promotes <strong>proteinuria</strong> and accelerates <strong>chronic kidney disease (CKD)</strong></li>
+        <li>↑ calcium excretion → ↑ risk of <strong>kidney stones</strong></li>
+        <li>Kidneys are both the <em>target</em> and the <em>regulator</em> of Na⁺ balance</li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🦴 Bones</h4>
+      <ul>
+        <li>High Na⁺ excretion drags <strong>calcium</strong> into urine (coupled transport)</li>
+        <li>Chronic high salt → negative calcium balance → <strong>osteoporosis</strong></li>
+        <li>~40 % of body sodium is stored in bone (exchangeable reserve)</li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🫄 Stomach / GI Tract</h4>
+      <ul>
+        <li>High salt intake damages gastric mucosa → ↑ risk of <strong>gastric cancer</strong></li>
+        <li>Enhances <em>H. pylori</em> colonization</li>
+        <li>GI losses (diarrhea, vomiting) can cause acute hyponatremia</li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🦠 Immune System</h4>
+      <ul>
+        <li>High Na⁺ in tissue → activates <strong>Th17 cells</strong> → pro-inflammatory</li>
+        <li>Promotes autoimmune responses</li>
+        <li>Linked to worsening of <strong>multiple sclerosis</strong>, <strong>rheumatoid arthritis</strong></li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>👁️ Eyes</h4>
+      <ul>
+        <li>Hypertension from Na⁺ overload → <strong>hypertensive retinopathy</strong></li>
+        <li>Severe hypernatremia → lens dehydration</li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🩸 Blood (Hematology)</h4>
+      <ul>
+        <li>Na⁺ is the major determinant of <strong>plasma osmolality</strong></li>
+        <li>Hyponatremia → ↑ blood viscosity changes, cell swelling</li>
+        <li>IV normal saline (0.9 % NaCl) is a cornerstone of <strong>volume resuscitation</strong></li>
+      </ul>
+    </div>
+    <div class="organ-card">
+      <h4>🧬 Skin</h4>
+      <ul>
+        <li>Skin is a major <strong>Na⁺ storage organ</strong> (bound to glycosaminoglycans)</li>
+        <li>Skin Na⁺ activates local macrophages → VEGF-C → lymphatic remodeling</li>
+        <li>Edema manifests visibly in skin (pitting edema)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 2. POTASSIUM -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="potassium-section" id="potassium-overview">
+  <h2>2. Kalium (Potassium — K⁺)</h2>
+
+  <div class="card">
+    <p><strong>Potassium</strong> is the principal <em>intracellular</em> cation. Normal serum: <strong>3.5–5.0 mmol/L</strong>. Total body K⁺ ≈ <strong>3,500 mmol (≈ 140 g)</strong>, with <strong>98 % inside cells</strong> and only 2 % in extracellular fluid. This steep gradient is maintained by the <strong>Na⁺/K⁺-ATPase pump</strong> (3 Na⁺ out, 2 K⁺ in) and is absolutely critical for cardiac rhythm.</p>
+  </div>
+
+  <h3 id="potassium-creation">2a. Creation &amp; Dietary Sources</h3>
+  <div class="card">
+    <p>Like sodium, K⁺ is an element — it must come from the diet:</p>
+    <ul>
+      <li><strong>Fruits:</strong> bananas, oranges, avocados, dried apricots</li>
+      <li><strong>Vegetables:</strong> potatoes, spinach, tomatoes, broccoli</li>
+      <li><strong>Legumes &amp; nuts:</strong> lentils, kidney beans, almonds</li>
+      <li><strong>Dairy:</strong> milk, yogurt</li>
+      <li><strong>Meat &amp; fish:</strong> salmon, chicken</li>
+    </ul>
+    <div class="info-box">
+      <strong>Recommended intake:</strong> WHO recommends ≥ 3,510 mg/day (≈ 90 mmol). Most adults consume only 60–70 mmol/day — a potassium <em>deficit</em> that mirrors the sodium <em>excess</em>.
+    </div>
+  </div>
+
+  <h3 id="potassium-elimination">2b. Elimination Pathways</h3>
+  <div class="card">
+    <table>
+      <tr><th>Route</th><th>% of Excretion</th><th>Notes</th></tr>
+      <tr><td><strong>Kidneys (urine)</strong></td><td>~90 %</td><td>Secreted in the <strong>collecting duct</strong> (principal cells) under aldosterone control. Aldosterone ↑ → K⁺ excretion ↑.</td></tr>
+      <tr><td><strong>GI tract (colon)</strong></td><td>~10 %</td><td>Becomes major route in <strong>renal failure</strong> (colonic K⁺ secretion upregulates).</td></tr>
+      <tr><td><strong>Sweat</strong></td><td>&lt;5 %</td><td>~5 mmol/L in sweat (much less than Na⁺).</td></tr>
+    </table>
+
+    <h4 style="margin-top:18px;">Internal K⁺ Shifts (Transcellular Movement)</h4>
+    <p>Because 98 % of K⁺ is intracellular, small shifts between ICF and ECF cause big changes in serum K⁺:</p>
+    <table>
+      <tr><th>Drives K⁺ INTO cells (↓ serum K⁺)</th><th>Drives K⁺ OUT of cells (↑ serum K⁺)</th></tr>
+      <tr><td>Insulin</td><td>Acidosis (H⁺/K⁺ exchange)</td></tr>
+      <tr><td>β₂-adrenergic stimulation (epinephrine)</td><td>Cell lysis / rhabdomyolysis</td></tr>
+      <tr><td>Alkalosis</td><td>Hyperglycemia / hyperosmolality</td></tr>
+      <tr><td>Aldosterone (also ↑ renal excretion)</td><td>β-blockers</td></tr>
+      <tr><td>Hypothermia (rewarming reverses)</td><td>Digoxin toxicity (blocks Na⁺/K⁺-ATPase)</td></tr>
+    </table>
+  </div>
+
+  <h3 id="potassium-organs">2c. Impact of Potassium on Every Organ System</h3>
+  <div class="organ-grid">
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🫀 Heart — THE Critical Organ</h4>
+      <ul>
+        <li>K⁺ sets the <strong>resting membrane potential</strong> of cardiomyocytes (~−90 mV)</li>
+        <li><strong>Hypokalemia (&lt;3.5)</strong>:
+          <ul>
+            <li>Membrane hyperpolarization → delayed repolarization → <strong>prolonged QT interval</strong></li>
+            <li>U waves on ECG, ST depression, T-wave flattening</li>
+            <li>Risk of <strong>Torsades de Pointes, ventricular fibrillation, sudden cardiac death</strong></li>
+            <li>Potentiates <strong>digoxin toxicity</strong></li>
+          </ul>
+        </li>
+        <li><strong>Hyperkalemia (&gt;5.5)</strong>:
+          <ul>
+            <li>Membrane depolarization → <strong>peaked T waves → widened QRS → sine wave → asystole</strong></li>
+            <li>Life-threatening at K⁺ &gt; 6.5 mmol/L</li>
+            <li>Emergency treatment: IV calcium gluconate (cardioprotection), insulin + glucose, salbutamol, dialysis</li>
+          </ul>
+        </li>
+        <li><strong>Adequate K⁺ intake lowers blood pressure</strong> (counteracts Na⁺ effects, promotes natriuresis)</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">💪 Skeletal Muscle</h4>
+      <ul>
+        <li>Hypokalemia → muscle weakness, cramps, <strong>rhabdomyolysis</strong> (severe), paralytic ileus</li>
+        <li>Hyperkalemia → paresthesias, weakness → flaccid paralysis</li>
+        <li>The Na⁺/K⁺-ATPase in muscle consumes ~20–30 % of resting energy expenditure</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🫘 Kidneys</h4>
+      <ul>
+        <li>Chronic hypokalemia → <strong>hypokalemic nephropathy</strong> (tubulointerstitial fibrosis, cyst formation)</li>
+        <li>Impaired urinary concentrating ability → <strong>nephrogenic diabetes insipidus</strong></li>
+        <li>K⁺ promotes <strong>citrate excretion</strong> → protects against calcium kidney stones</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🧠 Brain &amp; Nerves</h4>
+      <ul>
+        <li>K⁺ channels regulate neuronal excitability</li>
+        <li>Severe hypokalemia → lethargy, confusion</li>
+        <li>Hyperkalemia → paresthesias (tingling, numbness)</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🦴 Bones</h4>
+      <ul>
+        <li>Alkaline potassium salts (from fruits/vegetables) buffer acid load → <strong>reduce bone calcium loss</strong></li>
+        <li>High K⁺ diets associated with <strong>higher bone mineral density</strong></li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🫄 GI Tract</h4>
+      <ul>
+        <li>Hypokalemia → smooth muscle dysfunction → <strong>constipation, paralytic ileus</strong></li>
+        <li>Vomiting/diarrhea → major cause of K⁺ loss</li>
+        <li>Colon upregulates K⁺ secretion when kidneys fail</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🩸 Endocrine System</h4>
+      <ul>
+        <li>K⁺ directly stimulates <strong>aldosterone release</strong> from adrenal cortex (negative feedback loop)</li>
+        <li>Hypokalemia impairs <strong>insulin secretion</strong> → glucose intolerance</li>
+        <li>↑ K⁺ intake linked to ↓ risk of <strong>type 2 diabetes</strong></li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--potassium);">
+      <h4 style="color:var(--potassium);">🩸 Blood Vessels</h4>
+      <ul>
+        <li>K⁺ causes <strong>endothelium-dependent vasodilation</strong> (hyperpolarization of smooth muscle)</li>
+        <li>Counteracts the vasoconstrictive effect of Na⁺</li>
+        <li>High K⁺ diets reduce <strong>arterial stiffness</strong> and <strong>carotid intima-media thickness</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 3. CREATININE -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="creatinine-section" id="creatinine-overview">
+  <h2>3. Kreatinin (Creatinine)</h2>
+
+  <div class="card">
+    <p><strong>Creatinine</strong> is a <em>waste product</em> of muscle energy metabolism. Normal serum: <strong>0.6–1.2 mg/dL (53–106 µmol/L)</strong> in adults (varies by muscle mass, age, sex). Unlike Na⁺ and K⁺, creatinine is <strong>produced endogenously</strong> and serves as a key <strong>biomarker of kidney function</strong>.</p>
+  </div>
+
+  <h3 id="creatinine-creation">3a. Creation &amp; Metabolism</h3>
+  <div class="card">
+    <div class="diagram">
+      <strong>Step 1 — In the LIVER:</strong><br>
+      Arginine + Glycine → <strong>Guanidinoacetate</strong> (via AGAT enzyme)<br>
+      Guanidinoacetate + SAM → <strong>Creatine</strong> (via GAMT enzyme)<br>
+      <br>
+      <strong>Step 2 — In MUSCLE CELLS:</strong><br>
+      Creatine + ATP → <strong>Phosphocreatine (PCr)</strong> (via creatine kinase)<br>
+      PCr serves as a rapid energy reserve (regenerates ATP in ~10 sec during intense effort)<br>
+      <br>
+      <strong>Step 3 — Spontaneous &amp; Non-Enzymatic:</strong><br>
+      ~1.7 % of total creatine/phosphocreatine <strong>spontaneously dehydrates</strong> daily → <strong>CREATININE</strong><br>
+      This occurs at a <em>constant rate</em> proportional to muscle mass<br>
+      <br>
+      <strong>Step 4 — Enters blood → Filtered by kidneys → Excreted in urine</strong>
+    </div>
+
+    <p><strong>Additional source:</strong> Dietary creatine from <strong>red meat and fish</strong> (~1–2 g/day for omnivores) contributes to the creatine pool and thus to creatinine production. Vegetarians typically have lower serum creatinine.</p>
+
+    <div class="info-box tip">
+      <strong>Why creatinine is useful as a kidney marker:</strong> Its production rate is nearly <em>constant</em> (proportional to muscle mass), it is <strong>freely filtered</strong> at the glomerulus, and it is <strong>not significantly reabsorbed</strong>. Therefore, serum creatinine rises when the kidneys' filtering capacity (GFR) drops.
+    </div>
+  </div>
+
+  <h3 id="creatinine-elimination">3b. Elimination &amp; Glomerular Filtration Rate (GFR)</h3>
+  <div class="card">
+    <table>
+      <tr><th>Route</th><th>Details</th></tr>
+      <tr><td><strong>Glomerular filtration</strong></td><td>~90 % of creatinine clearance. Freely filtered (MW ~113 Da, not protein-bound).</td></tr>
+      <tr><td><strong>Tubular secretion</strong></td><td>~10 % is actively secreted in the <strong>proximal tubule</strong> (via OCT2 and MATE transporters). This means creatinine clearance <em>slightly overestimates</em> true GFR.</td></tr>
+      <tr><td><strong>Extrarenal</strong></td><td>Minimal. In severe CKD, gut bacteria can degrade some creatinine.</td></tr>
+    </table>
+
+    <h4 style="margin-top:18px;">From Creatinine to eGFR</h4>
+    <p>The <strong>estimated Glomerular Filtration Rate (eGFR)</strong> is calculated from serum creatinine using formulas that adjust for age, sex, and race:</p>
+    <ul>
+      <li><strong>CKD-EPI 2021</strong> (current gold standard): uses creatinine, age, and sex.</li>
+      <li><strong>MDRD</strong> (older): less accurate at higher GFR values.</li>
+      <li><strong>Cockcroft-Gault</strong>: estimates creatinine <em>clearance</em> (not eGFR); accounts for weight.</li>
+    </ul>
+    <table>
+      <tr><th>eGFR (mL/min/1.73m²)</th><th>CKD Stage</th><th>Interpretation</th></tr>
+      <tr><td>≥ 90</td><td>G1</td><td>Normal or high</td></tr>
+      <tr><td>60–89</td><td>G2</td><td>Mildly decreased</td></tr>
+      <tr><td>45–59</td><td>G3a</td><td>Mild-to-moderately decreased</td></tr>
+      <tr><td>30–44</td><td>G3b</td><td>Moderately-to-severely decreased</td></tr>
+      <tr><td>15–29</td><td>G4</td><td>Severely decreased</td></tr>
+      <tr><td>&lt; 15</td><td>G5</td><td>Kidney failure (dialysis/transplant)</td></tr>
+    </table>
+
+    <div class="info-box warn">
+      <strong>Limitations of creatinine:</strong>
+      <ul>
+        <li>Creatinine is a <strong>late marker</strong> — GFR can drop by 50 % before creatinine rises above normal range ("creatinine-blind range").</li>
+        <li>Affected by <strong>muscle mass</strong> — elderly, cachectic patients may have "normal" creatinine despite poor GFR.</li>
+        <li>Affected by <strong>diet</strong> — large meat meal can transiently raise creatinine.</li>
+        <li>Some drugs (trimethoprim, cimetidine) block tubular secretion → raise creatinine <em>without changing GFR</em>.</li>
+        <li><strong>Cystatin C</strong> is an alternative/complementary biomarker not affected by muscle mass.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 id="creatinine-organs">3c. Creatinine &amp; Organ Systems</h3>
+  <div class="organ-grid">
+    <div class="organ-card" style="border-top-color: var(--creatinine);">
+      <h4 style="color:var(--creatinine);">🫘 Kidneys — Primary Relevance</h4>
+      <ul>
+        <li>Serum creatinine is the <strong>cornerstone biomarker</strong> for renal function</li>
+        <li>Rising creatinine = declining GFR = progressive kidney disease</li>
+        <li><strong>Acute Kidney Injury (AKI):</strong> creatinine rise of ≥0.3 mg/dL in 48 hrs or ≥1.5× baseline in 7 days (KDIGO criteria)</li>
+        <li>Creatinine clearance used to <strong>dose-adjust medications</strong> (e.g., DOACs, metformin, antibiotics)</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--creatinine);">
+      <h4 style="color:var(--creatinine);">🫀 Heart — The Cardiorenal Axis</h4>
+      <ul>
+        <li><strong>Heart failure → ↓ cardiac output → ↓ renal perfusion → ↑ creatinine</strong> (cardiorenal syndrome type 1)</li>
+        <li><strong>CKD → fluid overload + uremic toxins → worsens heart failure</strong> (cardiorenal syndrome type 4)</li>
+        <li>Rising creatinine in HF patients is a strong <strong>prognostic marker</strong> for mortality</li>
+        <li>eGFR determines whether certain CV drugs are safe (e.g., SGLT2 inhibitors, ACE inhibitors, spironolactone)</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--creatinine);">
+      <h4 style="color:var(--creatinine);">💪 Muscles</h4>
+      <ul>
+        <li>Creatinine production is <strong>directly proportional to muscle mass</strong></li>
+        <li>Bodybuilders / high-muscle individuals → higher baseline creatinine (not necessarily kidney disease)</li>
+        <li>Sarcopenia / cachexia → misleadingly low creatinine (masks kidney disease)</li>
+        <li><strong>Rhabdomyolysis</strong> → massive creatinine (and CK) release → can cause AKI itself</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--creatinine);">
+      <h4 style="color:var(--creatinine);">🧠 Brain (Uremic Encephalopathy)</h4>
+      <ul>
+        <li>When creatinine is very high (advanced CKD) → accumulated uremic toxins cause <strong>confusion, asterixis, seizures, coma</strong></li>
+        <li>Creatinine itself is not toxic; it <em>tracks</em> with hundreds of other retained uremic toxins</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--creatinine);">
+      <h4 style="color:var(--creatinine);">🩸 Blood &amp; Metabolism</h4>
+      <ul>
+        <li>Advanced CKD (high creatinine) → <strong>anemia</strong> (low erythropoietin)</li>
+        <li>Metabolic acidosis (kidneys cannot excrete H⁺)</li>
+        <li>Hyperphosphatemia + hypocalcemia → secondary hyperparathyroidism → <strong>renal osteodystrophy</strong></li>
+        <li>Hyperkalemia (kidneys cannot excrete K⁺) — links back to potassium section!</li>
+      </ul>
+    </div>
+    <div class="organ-card" style="border-top-color: var(--creatinine);">
+      <h4 style="color:var(--creatinine);">🫁 Lungs</h4>
+      <ul>
+        <li>Uremia + fluid overload → <strong>"uremic lung"</strong> — butterfly-pattern pulmonary edema on chest X-ray</li>
+        <li>Metabolic acidosis → Kussmaul breathing (respiratory compensation)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 4. INTERACTIONS -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="interaction-section" id="interactions">
+  <h2>4. Interactions Between Na⁺, K⁺ &amp; Creatinine</h2>
+
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">The Na⁺/K⁺ Relationship</h3>
+    <p>Sodium and potassium are <strong>physiological opponents</strong> — a yin-and-yang of cardiovascular regulation:</p>
+    <table>
+      <tr><th>Parameter</th><th>Effect of ↑ Na⁺</th><th>Effect of ↑ K⁺</th></tr>
+      <tr><td>Blood pressure</td><td>↑ Increases</td><td>↓ Decreases</td></tr>
+      <tr><td>Aldosterone</td><td>↓ (low Na⁺ stimulates it via RAAS)</td><td>↑ (high K⁺ directly stimulates it)</td></tr>
+      <tr><td>Renal Na⁺ excretion</td><td>↑ (via pressure natriuresis &amp; ANP)</td><td>↑ (K⁺ promotes natriuresis)</td></tr>
+      <tr><td>Vascular tone</td><td>Vasoconstriction</td><td>Vasodilation</td></tr>
+      <tr><td>Arterial stiffness</td><td>↑ Increases</td><td>↓ Decreases</td></tr>
+      <tr><td>Cardiac risk</td><td>↑ Increases</td><td>↓ Decreases (within normal range)</td></tr>
+    </table>
+
+    <div class="info-box">
+      <strong>The Na⁺/K⁺ ratio matters more than either alone.</strong> Studies show the <strong>urinary Na⁺/K⁺ ratio</strong> is a stronger predictor of hypertension and cardiovascular events than either sodium or potassium intake independently. Target ratio: &lt; 1.0 (molar).
+    </div>
+
+    <h3 style="border:none;padding:0;margin:22px 0 14px 0;">Linking Creatinine to Na⁺ and K⁺</h3>
+    <table>
+      <tr><th>Connection</th><th>Mechanism</th></tr>
+      <tr><td><strong>Kidney function determines electrolyte balance</strong></td><td>As GFR falls (creatinine rises), the kidneys lose the ability to excrete Na⁺ → fluid overload. They also lose the ability to excrete K⁺ → hyperkalemia risk.</td></tr>
+      <tr><td><strong>RAAS activation links all three</strong></td><td>Heart failure → ↓ renal perfusion → ↑ creatinine + RAAS activation → Na⁺ retention + K⁺ wasting (unless aldosterone antagonist is used).</td></tr>
+      <tr><td><strong>Diuretics affect all three</strong></td><td>Loop/thiazide diuretics → ↓ Na⁺ (desired) + ↓ K⁺ (undesired) + ↑ creatinine (pre-renal from volume depletion).</td></tr>
+      <tr><td><strong>ACE-I / ARBs</strong></td><td>↓ Aldosterone → ↑ Na⁺ excretion (good) + ↓ K⁺ excretion → hyperkalemia risk. May also ↑ creatinine by ↓ efferent arteriolar pressure (acceptable if &lt;30 % rise).</td></tr>
+      <tr><td><strong>High salt worsens kidney disease</strong></td><td>↑ Na⁺ → ↑ glomerular pressure → proteinuria → progressive nephron loss → ↑ creatinine over time.</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 5. RAAS -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="interaction-section" id="raas">
+  <h2>5. The RAAS — Master Regulator of Na⁺, K⁺ &amp; Blood Pressure</h2>
+  <div class="card">
+    <div class="diagram">
+      <strong>Trigger:</strong> ↓ Blood pressure / ↓ Na⁺ delivery to macula densa / sympathetic activation<br>
+      ↓<br>
+      <strong>KIDNEY (juxtaglomerular cells)</strong> → secretes <strong>RENIN</strong><br>
+      ↓<br>
+      <strong>LIVER</strong> constantly produces <strong>Angiotensinogen</strong><br>
+      Renin cleaves Angiotensinogen → <strong>Angiotensin I</strong><br>
+      ↓<br>
+      <strong>LUNGS (+ endothelium)</strong>: <strong>ACE</strong> converts Ang I → <strong>Angiotensin II</strong><br>
+      ↓<br>
+      <strong>ANGIOTENSIN II effects:</strong><br>
+      🔴 Potent vasoconstriction → ↑ blood pressure<br>
+      🔴 Stimulates <strong>aldosterone</strong> from adrenal cortex → Na⁺ retention + K⁺ excretion<br>
+      🔴 Stimulates <strong>ADH</strong> → water retention<br>
+      🔴 Stimulates thirst<br>
+      🔴 Direct Na⁺ reabsorption in proximal tubule<br>
+      🔴 Promotes cardiac fibrosis &amp; hypertrophy<br>
+      🔴 Pro-inflammatory &amp; pro-oxidative stress<br>
+      ↓<br>
+      <strong>Net result:</strong> ↑ blood volume, ↑ blood pressure, ↑ cardiac workload<br>
+      <br>
+      <strong>Counter-regulatory:</strong><br>
+      🟢 <strong>ANP/BNP</strong> (from stretched heart) → natriuresis + vasodilation + inhibits RAAS<br>
+      🟢 <strong>Prostaglandins</strong> → vasodilation of afferent arteriole<br>
+      🟢 <strong>Nitric Oxide</strong> → vasodilation
+    </div>
+
+    <div class="info-box">
+      <strong>Clinical pharmacology:</strong> Almost every major cardiovascular drug class interacts with RAAS:
+      <ul>
+        <li><strong>ACE inhibitors</strong> (ramipril, enalapril) — block Ang I → Ang II conversion</li>
+        <li><strong>ARBs</strong> (valsartan, losartan) — block Ang II receptor (AT1)</li>
+        <li><strong>Aldosterone antagonists</strong> (spironolactone, eplerenone) — block aldosterone → ↓ Na⁺ retention, ↓ K⁺ loss, ↓ cardiac fibrosis</li>
+        <li><strong>Direct renin inhibitors</strong> (aliskiren) — block renin</li>
+        <li><strong>ARNI</strong> (sacubitril/valsartan) — combines ARB + neprilysin inhibitor (↑ ANP/BNP levels)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 6. CV EFFECTS IN DEPTH -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="cv-section" id="cv-effects">
+  <h2>6. Cardiovascular Effects — In Depth</h2>
+
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">6a. Hypertension — The Silent Killer</h3>
+    <p>Hypertension (≥140/90 mmHg or ≥130/80 in US guidelines) is the single greatest contributor to cardiovascular mortality worldwide. Na⁺, K⁺, and kidney function (creatinine) are <em>central</em> to its pathophysiology:</p>
+    <table>
+      <tr><th>Mechanism</th><th>Role of Na⁺/K⁺/Creatinine</th></tr>
+      <tr><td>Volume-dependent hypertension</td><td>↑ Na⁺ retention → ↑ blood volume → ↑ BP. Common in CKD (↑ creatinine).</td></tr>
+      <tr><td>Renin-dependent hypertension</td><td>↑ RAAS → ↑ Na⁺ retention + vasoconstriction → ↑ BP. Treated with ACEi/ARB.</td></tr>
+      <tr><td>Salt sensitivity</td><td>~50 % of hypertensives are "salt-sensitive" — BP rises disproportionately with Na⁺ intake. More common in Black patients, elderly, CKD, diabetes.</td></tr>
+      <tr><td>Low K⁺ amplifies</td><td>Low K⁺ intake impairs natriuresis → Na⁺ accumulates more easily → ↑ BP.</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">6b. Heart Failure</h3>
+    <p>In heart failure, the body <em>misinterprets</em> reduced cardiac output as hypovolemia and activates RAAS aggressively:</p>
+    <ol>
+      <li>↓ cardiac output → ↓ renal perfusion → ↑ renin → ↑ Ang II + aldosterone</li>
+      <li>→ Na⁺ + water retention → ↑ blood volume → ↑ preload → further stretches the failing heart</li>
+      <li>→ Pulmonary and peripheral edema → dyspnea, leg swelling</li>
+      <li>→ ↑ creatinine (cardiorenal syndrome) → limits diuretic and ACEi dosing</li>
+    </ol>
+    <div class="info-box warn">
+      <strong>The "diuretic dilemma" in heart failure:</strong><br>
+      Diuretics relieve congestion (↓ Na⁺/water) but can cause ↑ creatinine (prerenal AKI) and ↓ K⁺ (arrhythmia risk). Balancing fluid removal with preserving kidney function and electrolytes is a daily clinical challenge.
+    </div>
+    <p><strong>Monitoring triad in heart failure:</strong> Clinicians check Na⁺, K⁺, and creatinine at <em>every visit</em> and after every medication change.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">6c. Arrhythmias</h3>
+    <table>
+      <tr><th>Electrolyte Disturbance</th><th>ECG Changes</th><th>Arrhythmia Risk</th></tr>
+      <tr><td>Hypokalemia</td><td>ST depression, flat T, U waves, prolonged QT</td><td>PVCs, VT, Torsades de Pointes, VF</td></tr>
+      <tr><td>Hyperkalemia</td><td>Peaked T → loss of P wave → wide QRS → sine wave</td><td>Bradycardia, heart block, VF, asystole</td></tr>
+      <tr><td>Hyponatremia</td><td>Non-specific (rarely arrhythmogenic alone)</td><td>Indirect: via associated volume/K⁺ changes</td></tr>
+      <tr><td>Hypernatremia</td><td>Non-specific</td><td>If severe dehydration → hypovolemia → ischemia → arrhythmia</td></tr>
+    </table>
+    <div class="info-box">
+      <strong>Clinical pearl:</strong> Before cardioversion or starting anti-arrhythmic drugs, <em>always</em> correct K⁺ to ≥4.0 mmol/L and Mg²⁺ to ≥2.0 mg/dL. Hypokalemia makes anti-arrhythmic drugs (especially amiodarone, sotalol) more pro-arrhythmic.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">6d. Atherosclerosis &amp; Coronary Artery Disease</h3>
+    <ul>
+      <li>Chronic high Na⁺ → endothelial dysfunction → ↓ NO → promotes plaque formation</li>
+      <li>Hypertension (driven by Na⁺) → mechanical shear stress → plaque rupture → MI/stroke</li>
+      <li>CKD (↑ creatinine) → accelerated atherosclerosis (uremic toxins, calcium-phosphate deposition)</li>
+      <li>K⁺ protects vessels: ↑ K⁺ → ↓ vascular smooth muscle proliferation, ↓ platelet aggregation</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">6e. Stroke</h3>
+    <ul>
+      <li>Hypertension (Na⁺-driven) is the <strong>#1 risk factor for stroke</strong> (both ischemic and hemorrhagic)</li>
+      <li>↑ K⁺ intake → 24 % lower risk of stroke (meta-analysis, Lancet 2013)</li>
+      <li>Severe hyponatremia → brain edema → herniation (a medical emergency)</li>
+      <li>CKD is an independent stroke risk factor</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 7. CLINICAL REFERENCE -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="interaction-section" id="clinical">
+  <h2>7. Clinical Reference Ranges &amp; Red Flags</h2>
+  <div class="card">
+    <table>
+      <tr>
+        <th>Parameter</th><th>Normal Range</th><th>Mild Abnormality</th><th>🚨 Danger Zone</th>
+      </tr>
+      <tr>
+        <td><strong>Serum Na⁺</strong></td>
+        <td>135–145 mmol/L</td>
+        <td>130–134 or 146–149</td>
+        <td>&lt;125 (seizures, brain edema) or &gt;155 (coma)</td>
+      </tr>
+      <tr>
+        <td><strong>Serum K⁺</strong></td>
+        <td>3.5–5.0 mmol/L</td>
+        <td>3.0–3.4 or 5.1–5.5</td>
+        <td>&lt;2.5 (cardiac arrest risk) or &gt;6.5 (cardiac arrest risk)</td>
+      </tr>
+      <tr>
+        <td><strong>Serum Creatinine</strong></td>
+        <td>0.6–1.2 mg/dL (♂)<br>0.5–1.1 mg/dL (♀)</td>
+        <td>1.3–2.0 mg/dL</td>
+        <td>&gt;4.0 mg/dL (consider dialysis evaluation)</td>
+      </tr>
+      <tr>
+        <td><strong>eGFR</strong></td>
+        <td>≥90 mL/min/1.73m²</td>
+        <td>60–89 (CKD G2)</td>
+        <td>&lt;15 (kidney failure, G5)</td>
+      </tr>
+      <tr>
+        <td><strong>BUN (Harnstoff)</strong></td>
+        <td>7–20 mg/dL</td>
+        <td>21–40 mg/dL</td>
+        <td>&gt;100 mg/dL (severe uremia)</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 8. MEDICATIONS -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="cv-section" id="medications">
+  <h2>8. Key CV Medications &amp; Their Effect on Na⁺, K⁺, Creatinine</h2>
+  <div class="card">
+    <table>
+      <tr><th>Drug Class</th><th>Na⁺ Effect</th><th>K⁺ Effect</th><th>Creatinine Effect</th><th>CV Benefit</th></tr>
+      <tr>
+        <td><strong>Loop Diuretics</strong><br>(furosemide, torasemide)</td>
+        <td>↓↓ Natriuresis</td>
+        <td>↓↓ Kaliuresis</td>
+        <td>↑ (if over-diuresed)</td>
+        <td>Decongestion in HF</td>
+      </tr>
+      <tr>
+        <td><strong>Thiazide Diuretics</strong><br>(HCT, chlorthalidone)</td>
+        <td>↓ Natriuresis</td>
+        <td>↓ Kaliuresis</td>
+        <td>↑ (mild)</td>
+        <td>↓ BP, ↓ stroke risk</td>
+      </tr>
+      <tr>
+        <td><strong>ACE Inhibitors</strong><br>(ramipril, enalapril)</td>
+        <td>↓ (↑ excretion)</td>
+        <td>↑ (↓ aldosterone)</td>
+        <td>↑ (up to 30% acceptable)</td>
+        <td>↓ BP, ↓ HF mortality, renoprotection</td>
+      </tr>
+      <tr>
+        <td><strong>ARBs</strong><br>(valsartan, candesartan)</td>
+        <td>↓</td>
+        <td>↑</td>
+        <td>↑ (up to 30% acceptable)</td>
+        <td>Same as ACEi; less cough</td>
+      </tr>
+      <tr>
+        <td><strong>MRA</strong><br>(spironolactone, eplerenone)</td>
+        <td>↓</td>
+        <td>↑↑</td>
+        <td>↑ (mild)</td>
+        <td>↓ HF mortality, anti-fibrotic</td>
+      </tr>
+      <tr>
+        <td><strong>ARNI</strong><br>(sacubitril/valsartan)</td>
+        <td>↓↓</td>
+        <td>↑</td>
+        <td>↑</td>
+        <td>Superior to ACEi in HFrEF</td>
+      </tr>
+      <tr>
+        <td><strong>SGLT2 Inhibitors</strong><br>(empagliflozin, dapagliflozin)</td>
+        <td>↓ (osmotic diuresis)</td>
+        <td>→ / slight ↑</td>
+        <td>↑ initial dip then stable</td>
+        <td>↓ HF hospitalization, renoprotection, ↓ CV death</td>
+      </tr>
+      <tr>
+        <td><strong>Beta-Blockers</strong><br>(bisoprolol, metoprolol)</td>
+        <td>→</td>
+        <td>↑ (mild; ↓ renin)</td>
+        <td>→</td>
+        <td>↓ HR, ↓ HF mortality, anti-arrhythmic</td>
+      </tr>
+      <tr>
+        <td><strong>K⁺ Supplements</strong><br>(KCl, K-citrate)</td>
+        <td>→</td>
+        <td>↑</td>
+        <td>→</td>
+        <td>Correct hypokalemia, ↓ BP</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- 9. PRACTICAL TAKE-AWAYS -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section class="interaction-section" id="practical">
+  <h2>9. Practical Take-Aways for Cardiovascular Health</h2>
+  <div class="card">
+    <h3 style="border:none;padding:0;margin:0 0 14px 0;">🍽️ Dietary Strategy</h3>
+    <table>
+      <tr><th>Action</th><th>Target</th><th>CV Benefit</th></tr>
+      <tr><td><strong>Reduce salt intake</strong></td><td>&lt; 5 g NaCl/day (&lt; 2 g Na⁺)</td><td>↓ BP by 5–10 mmHg; ↓ stroke &amp; MI risk</td></tr>
+      <tr><td><strong>Increase K⁺-rich foods</strong></td><td>≥ 3.5 g K⁺/day</td><td>↓ BP, ↓ stroke by 24 %, ↓ arterial stiffness</td></tr>
+      <tr><td><strong>Aim for Na⁺/K⁺ ratio &lt; 1</strong></td><td>More K⁺ than Na⁺ (molar)</td><td>Strongest dietary predictor of CV outcomes</td></tr>
+      <tr><td><strong>DASH diet</strong></td><td>High fruits/veg/low-fat dairy, low sat fat &amp; salt</td><td>↓ BP comparable to single-drug therapy</td></tr>
+      <tr><td><strong>Adequate hydration</strong></td><td>~1.5–2 L/day (adjust for HF/CKD)</td><td>Prevents prerenal AKI and creatinine spikes</td></tr>
+      <tr><td><strong>Limit processed foods</strong></td><td>Responsible for ~75 % of dietary Na⁺</td><td>Easiest way to cut salt without counting grams</td></tr>
+    </table>
+
+    <h3 style="border:none;padding:0;margin:22px 0 14px 0;">🩺 Monitoring Strategy</h3>
+    <ul>
+      <li>Check <strong>Na⁺, K⁺, creatinine, and eGFR</strong> at baseline and after every medication change (especially ACEi, ARBs, MRAs, diuretics).</li>
+      <li>Recheck <strong>1–2 weeks</strong> after starting/changing dose of ACEi/ARB/MRA.</li>
+      <li>Accept <strong>up to 30 % rise</strong> in creatinine with ACEi/ARB — this reflects hemodynamic changes, not damage.</li>
+      <li>Keep <strong>K⁺ ≥ 4.0 mmol/L</strong> in heart failure and post-MI patients (reduces arrhythmia risk).</li>
+      <li>In CKD patients on ACEi + MRA: <strong>watch K⁺ closely</strong> — risk of life-threatening hyperkalemia.</li>
+      <li>Use <strong>24-hour urine</strong> for accurate assessment of Na⁺ and K⁺ intake when needed.</li>
+    </ul>
+
+    <h3 style="border:none;padding:0;margin:22px 0 14px 0;">🏋️ Exercise &amp; Lifestyle (Linking to Anti-Bauchfett-Formel)</h3>
+    <ul>
+      <li><strong>Regular exercise</strong> (150 min/week moderate) → ↓ BP by 5–8 mmHg, improves renal blood flow, promotes Na⁺ excretion via sweat.</li>
+      <li><strong>Visceral fat reduction</strong> → ↓ insulin resistance → ↓ sympathetic activation → ↓ RAAS activation → better Na⁺/K⁺ balance.</li>
+      <li><strong>Weight loss</strong> of 5 kg → ↓ BP by ~4 mmHg. Visceral fat is especially RAAS-activating (adipocytes produce angiotensinogen!).</li>
+      <li><strong>Muscle-preserving exercise</strong> → maintains healthy creatinine levels and metabolic rate.</li>
+      <li><strong>Limit alcohol</strong> → excess alcohol ↑ BP, depletes Mg²⁺ and K⁺.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!-- SUMMARY INFOGRAPHIC -->
+<!-- ════════════════════════════════════════════════════════ -->
+<section>
+  <div class="card" style="background:linear-gradient(135deg,#1a3a5c,#2980b9);color:#fff;text-align:center;padding:40px;">
+    <h2 style="margin-bottom:20px;font-size:1.6rem;">🔑 The Big Picture</h2>
+    <p style="font-size:1.1rem;max-width:800px;margin:0 auto;line-height:1.8;">
+      <strong>Na⁺</strong> drives water retention and blood pressure ↑<br>
+      <strong>K⁺</strong> counteracts Na⁺, protects the heart rhythm, and lowers BP ↓<br>
+      <strong>Creatinine</strong> tells you if the kidneys — the master regulators of both — are working<br><br>
+      <em>The kidneys, the heart, and these three molecules form a tightly coupled system.<br>
+      Understand their interplay, and you understand the foundation of cardiovascular medicine.</em>
+    </p>
+  </div>
+</section>
+
+</div><!-- /container -->
+
+<footer>
+  <p>📚 Educational reference document — not a substitute for medical advice.<br>
+  Sources: Harrison's Principles of Internal Medicine, Guyton &amp; Hall Textbook of Medical Physiology, ESC/AHA Guidelines, KDIGO Guidelines, WHO Salt Reduction Recommendations.<br>
+  Created for cardiovascular medicine self-study.</p>
+</footer>
+
+</body>
+</html>
